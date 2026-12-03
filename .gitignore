@@ -1,0 +1,10 @@
+# 只公开下列文件，其余一律不进入版本库。
+# 需要公开新内容时，在下面追加一条 ! 放行规则。
+*
+!.gitignore
+!.gitattributes
+!.editorconfig
+!README.md
+!LICENSE
+!CHANGELOG.md
+!VERSION

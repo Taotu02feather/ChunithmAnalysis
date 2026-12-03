@@ -1,0 +1,29 @@
+# 默认：文本文件统一 LF，检出时按平台换行
+* text=auto eol=lf
+
+# Windows 脚本：保留 CRLF，否则 cmd.exe 可能解析异常
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# CHUNITHM 谱面：制表符分隔、空格/制表符敏感，禁止任何行尾或编码转换
+*.c2s   -text
+
+# 二进制：不做 diff、不做换行转换
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.psd   binary
+*.wav   binary
+*.ogg   binary
+*.mp3   binary
+*.flac  binary
+*.mp4   binary
+*.zip   binary
+*.7z    binary
+*.rar   binary
+*.exe   binary
+*.dll   binary
+*.bin   binary
